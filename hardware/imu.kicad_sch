@@ -1,0 +1,17 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "dc515678-7709-454a-9f97-64e31eb1dbb6")
+	(paper "A4")
+	(title_block
+		(title "LED Matrix Screen")
+		(company "MarioS271")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "3")
+		)
+	)
+)
