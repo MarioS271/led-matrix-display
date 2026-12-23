@@ -4,7 +4,7 @@
  * @authors MarioS271
  */
 
-#include "hal/gpio.h"
+#include "hal/gpio_old.h"
 
 #include <soc/gpio_struct.h>
 #include "helpers/halt_execution.h"

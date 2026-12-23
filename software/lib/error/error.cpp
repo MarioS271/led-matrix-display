@@ -8,10 +8,11 @@
 #include "helpers/halt_execution.h"
 #include "logger.h"
 
-void error_check_callback(const char* tag,
-                          const esp_err_t expr,
-                          const std::source_location loc)
-{
+void error_check_callback(
+    const char* tag,
+    const esp_err_t expr,
+    const std::source_location loc
+) {
     if (expr == ESP_OK) [[likely]]
         return;
 
@@ -25,10 +26,11 @@ void error_check_callback(const char* tag,
     halt_execution(esp_err_to_name(expr), loc);
 }
 
-void warn_check_callback(const char* tag,
-                         const esp_err_t expr,
-                         const std::source_location loc)
-{
+void warn_check_callback(
+    const char* tag,
+    const esp_err_t expr,
+    const std::source_location loc
+) {
     if (expr == ESP_OK) [[likely]]
         return;
 

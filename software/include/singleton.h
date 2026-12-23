@@ -6,7 +6,7 @@
 
 #pragma once
 
-#include "hal/gpio.h"
+#include "hal/gpio_old.h"
 #include "hal/ledc.h"
 #include "hal/spi.h"
 #include "log_sources.h"

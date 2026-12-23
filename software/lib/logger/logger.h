@@ -8,10 +8,8 @@
 
 #include <esp_log.h>
 #include <freertos/FreeRTOS.h>
-#include "flags.h"
 
 class Logger {
-private:
     explicit Logger() = default;
     ~Logger() = default;
 
@@ -26,7 +24,6 @@ public:
         bool is_linefeed;
     };
 
-public:
     /**
      * @brief Returns a reference to the static logger instance
      * @note The instance will be created on the first call of this function
